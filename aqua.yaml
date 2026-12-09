@@ -9,11 +9,11 @@
 #   - all
 registries:
   - type: standard
-    ref: v4.467.0 # renovate: depName=aquaproj/aqua-registry
+    ref: v4.599.0 # renovate: depName=aquaproj/aqua-registry
 packages:
-  - name: go-task/task@v3.48.0
-  - name: suzuki-shunsuke/pinact@v3.9.0
-  - name: rhysd/actionlint@v1.7.10
-  - name: mpalmer/action-validator@v0.8.0
-  - name: hadolint/hadolint@v2.14.0
-  - name: koalaman/shellcheck@v0.11.0
+  - name: go-task/task@v3.55.0
+  - name: suzuki-shunsuke/pinact@v5.0.2
+  - name: rhysd/actionlint@v1.7.12
+  - name: mpalmer/action-validator@v0.9.0
+  - name: hadolint/hadolint@v2.16.1
+  - name: koalaman/shellcheck@v0.12.0

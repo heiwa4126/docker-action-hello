@@ -37,4 +37,4 @@ semver の tag をつけて push すると、GitHub Packages に docker image �
 
 [Package docker-action-hello](https://github.com/heiwa4126/docker-action-hello/pkgs/container/docker-action-hello)
 
-`test3.yml` と `prebuild/action.yml` は、このイメージを使用します。
+`test3.yml`と`prebuild/action.yml`は、このイメージを使用します。
