@@ -19,7 +19,7 @@ jobs:
       contents: read
     steps:
       # - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
-      - uses: heiwa4126/docker-action-hello@f3c701c28c54f0a2b0b0909d42041caa361e92c4 # v0.0.1
+      - uses: heiwa4126/docker-action-hello@65f90a6838d934a71f115627e6fff4161a7cbca2 # v0.0.1
         id: hello
         with:
           who-to-greet: "Mona the Octocat"
